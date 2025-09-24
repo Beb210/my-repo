@@ -1,0 +1,67 @@
+[
+    {
+        "order_id": "1",
+        "total_amount": "1999.00",
+        "status": "pending",
+        "created_at": "2025-05-01 22:08:47",
+        "username": "екркер",
+        "email": "feg@gmail.com",
+        "phone": "9999999999",
+        "address": "Ладожская 5",
+        "products": "Футболка (1 шт. - 1999.00 руб.)",
+        "product_names": "Футболка",
+        "total_quantity": "1"
+    },
+    {
+        "order_id": "2",
+        "total_amount": "13996.00",
+        "status": "pending",
+        "created_at": "2025-05-05 01:27:22",
+        "username": "123",
+        "email": "ty@gmail.com",
+        "phone": null,
+        "address": null,
+        "products": "Футболка (2 шт. - 1999.00 руб.),Джинсы (1 шт. - 3999.00 руб.),Ветровка (1 шт. - 5999.00 руб.)",
+        "product_names": "Футболка,Джинсы,Ветровка",
+        "total_quantity": "4"
+    },
+    {
+        "order_id": "3",
+        "total_amount": "11997.00",
+        "status": "pending",
+        "created_at": "2025-05-05 01:37:04",
+        "username": "123",
+        "email": "ty@gmail.com",
+        "phone": null,
+        "address": null,
+        "products": "Джинсы (3 шт. - 3999.00 руб.)",
+        "product_names": "Джинсы",
+        "total_quantity": "3"
+    },
+    {
+        "order_id": "4",
+        "total_amount": "14497.00",
+        "status": "pending",
+        "created_at": "2025-05-05 01:55:46",
+        "username": "123",
+        "email": "ty@gmail.com",
+        "phone": null,
+        "address": null,
+        "products": "Футболка (1 шт. - 1999.00 руб.),Свитер (1 шт. - 3499.00 руб.),Пальто (1 шт. - 8999.00 руб.)",
+        "product_names": "Футболка,Свитер,Пальто",
+        "total_quantity": "3"
+    },
+    {
+        "order_id": "5",
+        "total_amount": "8497.00",
+        "status": "pending",
+        "created_at": "2025-05-05 01:56:58",
+        "username": "араоа",
+        "email": "555@mail.ru",
+        "phone": null,
+        "address": null,
+        "products": "Футболка (1 шт. - 1999.00 руб.),Кроссовки (1 шт. - 4999.00 руб.),Рубашка (1 шт. - 1499.00 руб.)",
+        "product_names": "Футболка,Кроссовки,Рубашка",
+        "total_quantity": "3"
+    }
+]

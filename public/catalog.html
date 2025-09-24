@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог - BookMagazin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Логотип FashionStore" class="logo-img">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html" class="active">Каталог</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="login.html">Войти</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <a href="cart.html">
+                <img src="images/cart.png" alt="Корзина" class="cart-img">
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <h1>Каталог товаров</h1>
+        <div class="product-container">
+            <div class="product">
+                <img src="images/product1.jpg" alt="Научная литература" width="200">
+                <p>Научная литература</p>
+                <p class="price">1999 руб.</p>
+                <button class="add-to-cart" 
+                        data-id="1" 
+                        data-name="Научная литература"
+                        data-price="1999"
+                        data-image="images/product1.jpg">
+                    Добавить в корзину
+                </button>
+            </div>
+            <div class="product">
+                <img src="images/product2.jpg" alt="Комикс" width="200">
+                <p>Комикс</p>
+                <p class="price">3999 руб.</p>
+                <button class="add-to-cart" 
+                        data-id="2" 
+                        data-name="Комикс"
+                        data-price="3999"
+                        data-image="images/product2.jpg">
+                    Добавить в корзину
+                </button>
+            </div>
+            <div class="product">
+                <img src="images/product3.jpg" alt="Тетрадь" width="200">
+                <p>Тетрадь</p>
+                <p class="price">5999 руб.</p>
+                <button class="add-to-cart" 
+                        data-id="3" 
+                        data-name="Тетрадь"
+                        data-price="5999"
+                        data-image="images/product3.jpg">
+                    Добавить в корзину
+                </button>
+            </div>
+            <div class="product">
+                <img src="images/product4.jpg" alt="Гарри" width="200">
+                <p>Гарии</p>
+                <p class="price">4999 руб.</p>
+                <button class="add-to-cart" 
+                        data-id="4" 
+                        data-name="Гарии"
+                        data-price="4999"
+                        data-image="images/product4.jpg">
+                    Добавить в корзину
+                </button>
+            </div>
+            <div class="product">
+                <img src="images/product5.jpg" alt="Учебник" width="200">
+                <p>Учебник</p>
+                <p class="price">2999 руб.</p>
+                <button class="add-to-cart" 
+                        data-id="5" 
+                        data-name="Учебник"
+                        data-price="2999"
+                        data-image="images/product5.jpg">
+                    Добавить в корзину
+                </button>
+            </div>
+            <div class="product">
+                <img src="images/product6.jpg" alt="Фантастика" width="200">
+                <p>Фантастика</p>
+                <p class="price">3499 руб.</p>
+                <button class="add-to-cart" 
+                        data-id="6" 
+                        data-name="Фантастика"
+                        data-price="3499"
+                        data-image="images/product6.jpg">
+                    Добавить в корзину
+                </button>
+            </div>
+            <div class="product">
+                <img src="images/product7.jpg" alt="Философия" width="200">
+                <p>Философия</p>
+                <p class="price">1499 руб.</p>
+                <button class="add-to-cart" 
+                        data-id="7" 
+                        data-name="Философия"
+                        data-price="1499"
+                        data-image="images/product7.jpg">
+                    Добавить в корзину
+                </button>
+            </div>
+            <div class="product">
+                <img src="images/product8.jpg" alt="Шрек" width="200">
+                <p>Шрек</p>
+                <p class="price">8999 руб.</p>
+                <button class="add-to-cart" 
+                        data-id="8" 
+                        data-name="Шрек"
+                        data-price="8999"
+                        data-image="images/product8.jpg">
+                    Добавить в корзину
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 BookMagazin. Все права защищены.</p>
+            <p><a href="privacy.html">Политика конфиденциальности</a> | <a href="terms.html">Условия использования</a></p>
+            <p>Свяжитесь с нами: <a href="mailto:info@BookMagazin.ru">info@BookMagazin.ru</a></p>
+        </div>
+    </footer>
+
+    <script src="scripts/cart.js"></script>
+    <script>
+        // Инициализация корзины и обработчиков событий
+        document.addEventListener('DOMContentLoaded', () => {
+            // Проверяем, существует ли уже объект корзины
+            if (!window.cart) {
+                window.cart = new Cart();
+            }
+
+            // Добавляем обработчики для всех кнопок "Добавить в корзину"
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const product = {
+                        id: this.dataset.id,
+                        name: this.dataset.name,
+                        price: parseFloat(this.dataset.price),
+                        image: this.dataset.image
+                    };
+                    window.cart.addItem(product);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
